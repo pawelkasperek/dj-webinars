@@ -10,7 +10,7 @@
     "test:cli": "npx @modelcontextprotocol/inspector --cli node server.js --method tools/list"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.10.2",
+    "@modelcontextprotocol/sdk": "^1.26.0",
     "zod": "^3.24.3"
   }
 }
