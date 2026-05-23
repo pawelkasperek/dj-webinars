@@ -7,7 +7,7 @@
   },
   "dependencies": {
     "body-parser": "^2.2.0",
-    "express": "^4.21.2",
+    "express": "^4.22.2",
     "express-prom-bundle": "^8.0.0",
     "pg": "^8.14.1",
     "prom-client": "^15.1.3",

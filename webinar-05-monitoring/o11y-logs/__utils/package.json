@@ -7,9 +7,9 @@
   },
   "dependencies": {
     "@faker-js/faker": "^9.8.0",
-    "axios": "^1.6.2",
+    "axios": "^1.15.2",
     "chalk": "^4.1.2",
     "dotenv": "^16.5.0",
-    "uuid": "^9.0.1"
+    "uuid": "^14.0.0"
   }
 }
